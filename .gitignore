@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.vscode/
