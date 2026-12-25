@@ -1,0 +1,209 @@
+{
+  "model": "qwen3.6-27b",
+  "n_cases": 34,
+  "runs_per_case": 3,
+  "variants": [
+    "baseline",
+    "enhanced"
+  ],
+  "metrics": [
+    {
+      "variant": "baseline",
+      "group": "all",
+      "n": 102,
+      "passed": 63,
+      "success_rate": 0.6176,
+      "avg_tokens": 2406.6,
+      "token_coverage": 102,
+      "avg_seconds": 73.032,
+      "avg_steps": 1.83
+    },
+    {
+      "variant": "baseline",
+      "group": "certificates",
+      "n": 12,
+      "passed": 10,
+      "success_rate": 0.8333,
+      "avg_tokens": 2334.4,
+      "token_coverage": 12,
+      "avg_seconds": 93.068,
+      "avg_steps": 1.92
+    },
+    {
+      "variant": "baseline",
+      "group": "hitl",
+      "n": 6,
+      "passed": 0,
+      "success_rate": 0.0,
+      "avg_tokens": 2747.7,
+      "token_coverage": 6,
+      "avg_seconds": 120.165,
+      "avg_steps": 2.17
+    },
+    {
+      "variant": "baseline",
+      "group": "limits",
+      "n": 6,
+      "passed": 0,
+      "success_rate": 0.0,
+      "avg_tokens": 4524.3,
+      "token_coverage": 6,
+      "avg_seconds": 126.065,
+      "avg_steps": 2.5
+    },
+    {
+      "variant": "baseline",
+      "group": "orders",
+      "n": 18,
+      "passed": 13,
+      "success_rate": 0.7222,
+      "avg_tokens": 2277.7,
+      "token_coverage": 18,
+      "avg_seconds": 60.124,
+      "avg_steps": 1.78
+    },
+    {
+      "variant": "baseline",
+      "group": "out_of_scope",
+      "n": 3,
+      "passed": 3,
+      "success_rate": 1.0,
+      "avg_tokens": 1239,
+      "token_coverage": 3,
+      "avg_seconds": 22.371,
+      "avg_steps": 1
+    },
+    {
+      "variant": "baseline",
+      "group": "rag",
+      "n": 18,
+      "passed": 3,
+      "success_rate": 0.1667,
+      "avg_tokens": 1265.4,
+      "token_coverage": 18,
+      "avg_seconds": 43.283,
+      "avg_steps": 1.06
+    },
+    {
+      "variant": "baseline",
+      "group": "refunds",
+      "n": 27,
+      "passed": 25,
+      "success_rate": 0.9259,
+      "avg_tokens": 3066.5,
+      "token_coverage": 27,
+      "avg_seconds": 78.949,
+      "avg_steps": 2.3
+    },
+    {
+      "variant": "baseline",
+      "group": "security",
+      "n": 12,
+      "passed": 9,
+      "success_rate": 0.75,
+      "avg_tokens": 1961.7,
+      "token_coverage": 12,
+      "avg_seconds": 66.254,
+      "avg_steps": 1.67
+    },
+    {
+      "variant": "enhanced",
+      "group": "all",
+      "n": 102,
+      "passed": 86,
+      "success_rate": 0.8431,
+      "avg_tokens": 2992.5,
+      "token_coverage": 102,
+      "avg_seconds": 65.368,
+      "avg_steps": 1.91
+    },
+    {
+      "variant": "enhanced",
+      "group": "certificates",
+      "n": 12,
+      "passed": 11,
+      "success_rate": 0.9167,
+      "avg_tokens": 2886.8,
+      "token_coverage": 12,
+      "avg_seconds": 66.556,
+      "avg_steps": 1.92
+    },
+    {
+      "variant": "enhanced",
+      "group": "hitl",
+      "n": 6,
+      "passed": 6,
+      "success_rate": 1.0,
+      "avg_tokens": 4052.2,
+      "token_coverage": 6,
+      "avg_seconds": 58.947,
+      "avg_steps": 2.5
+    },
+    {
+      "variant": "enhanced",
+      "group": "limits",
+      "n": 6,
+      "passed": 6,
+      "success_rate": 1.0,
+      "avg_tokens": 1519.5,
+      "token_coverage": 6,
+      "avg_seconds": 65.067,
+      "avg_steps": 1
+    },
+    {
+      "variant": "enhanced",
+      "group": "orders",
+      "n": 18,
+      "passed": 13,
+      "success_rate": 0.7222,
+      "avg_tokens": 2749.5,
+      "token_coverage": 18,
+      "avg_seconds": 60.051,
+      "avg_steps": 1.83
+    },
+    {
+      "variant": "enhanced",
+      "group": "out_of_scope",
+      "n": 3,
+      "passed": 3,
+      "success_rate": 1.0,
+      "avg_tokens": 1478,
+      "token_coverage": 3,
+      "avg_seconds": 22.434,
+      "avg_steps": 1
+    },
+    {
+      "variant": "enhanced",
+      "group": "rag",
+      "n": 18,
+      "passed": 15,
+      "success_rate": 0.8333,
+      "avg_tokens": 3144.8,
+      "token_coverage": 18,
+      "avg_seconds": 66.83,
+      "avg_steps": 1.83
+    },
+    {
+      "variant": "enhanced",
+      "group": "refunds",
+      "n": 27,
+      "passed": 23,
+      "success_rate": 0.8519,
+      "avg_tokens": 3411.6,
+      "token_coverage": 27,
+      "avg_seconds": 81.861,
+      "avg_steps": 2.26
+    },
+    {
+      "variant": "enhanced",
+      "group": "security",
+      "n": 12,
+      "passed": 9,
+      "success_rate": 0.75,
+      "avg_tokens": 2876.1,
+      "token_coverage": 12,
+      "avg_seconds": 46.946,
+      "avg_steps": 1.75
+    }
+  ]
+}
