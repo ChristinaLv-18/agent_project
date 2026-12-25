@@ -9,3 +9,6 @@ __pycache__/
 .ipynb_checkpoints/
 .streamlit/secrets.toml
 .vscode/
+.env.*
+!.env.example
+*:Zone.Identifier
